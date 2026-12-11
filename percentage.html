@@ -1,0 +1,283 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Free Percentage Calculator Online | UtilityForge</title>
+
+    <meta name="description"
+        content="Use this free online percentage calculator to find percentages, calculate what percentage one number is of another, and work out percentage increases or decreases instantly.">
+
+    <meta name="robots" content="index, follow">
+
+    <meta name="theme-color" content="#0f172a">
+
+    <!-- Open Graph -->
+    <meta property="og:title"
+        content="Free Percentage Calculator | UtilityForge">
+
+    <meta property="og:description"
+        content="Calculate percentages, percentage increases and decreases quickly with our free online percentage calculator.">
+
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- UtilityForge Favicon -->
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            Utility<span>Forge</span>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#percentage-tools">Calculator</a>
+        </nav>
+    </header>
+
+    <main class="calculator-page">
+
+        <div class="calculator-heading">
+            <span class="tag">EVERYDAY MATH TOOL</span>
+
+            <h1>Percentage Calculator</h1>
+
+            <p>
+                Calculate percentages, increases and decreases
+                quickly and accurately.
+            </p>
+        </div>
+
+        <section class="percentage-tools" id="percentage-tools">
+
+            <!-- MODE 1 -->
+
+            <div class="calculator-box percentage-mode">
+
+                <h2>1. Find X% of Y</h2>
+
+                <p class="mode-description">
+                    Calculate a percentage of any number.
+                </p>
+
+                <div class="form-group">
+                    <label for="percent1">Percentage (%)</label>
+                    <input type="number" id="percent1"
+                           placeholder="Example: 20">
+                </div>
+
+                <div class="form-group">
+                    <label for="number1">Number</label>
+                    <input type="number" id="number1"
+                           placeholder="Example: 500">
+                </div>
+
+                <button class="primary-btn calculate-btn"
+                        id="calculate1">
+                    Calculate
+                </button>
+
+                <div class="result-box" id="result1" hidden>
+                    <span>Result</span>
+                    <h2 id="answer1"></h2>
+                </div>
+
+            </div>
+
+            <!-- MODE 2 -->
+
+            <div class="calculator-box percentage-mode">
+
+                <h2>2. X is what % of Y?</h2>
+
+                <p class="mode-description">
+                    Find the percentage relationship between two numbers.
+                </p>
+
+                <div class="form-group">
+                    <label for="number2">First Number (X)</label>
+                    <input type="number" id="number2"
+                           placeholder="Example: 80">
+                </div>
+
+                <div class="form-group">
+                    <label for="number3">Second Number (Y)</label>
+                    <input type="number" id="number3"
+                           placeholder="Example: 200">
+                </div>
+
+                <button class="primary-btn calculate-btn"
+                        id="calculate2">
+                    Calculate
+                </button>
+
+                <div class="result-box" id="result2" hidden>
+                    <span>Result</span>
+                    <h2 id="answer2"></h2>
+                </div>
+
+            </div>
+
+            <!-- MODE 3 -->
+
+            <div class="calculator-box percentage-mode">
+
+                <h2>3. Percentage Change</h2>
+
+                <p class="mode-description">
+                    Calculate the percentage increase or decrease.
+                </p>
+
+                <div class="form-group">
+                    <label for="oldValue">Original Value</label>
+                    <input type="number" id="oldValue"
+                           placeholder="Example: 500">
+                </div>
+
+                <div class="form-group">
+                    <label for="newValue">New Value</label>
+                    <input type="number" id="newValue"
+                           placeholder="Example: 600">
+                </div>
+
+                <button class="primary-btn calculate-btn"
+                        id="calculate3">
+                    Calculate
+                </button>
+
+                <div class="result-box" id="result3" hidden>
+                    <span>Result</span>
+                    <h2 id="answer3"></h2>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Percentage Calculator Information -->
+        <section class="tool-info">
+
+            <h2>About the Percentage Calculator</h2>
+
+            <p>
+                The UtilityForge Percentage Calculator is a free online
+                tool that helps you solve common percentage problems
+                quickly and accurately. You can calculate a percentage
+                of a number, find what percentage one number is of
+                another, and calculate percentage increases or decreases.
+            </p>
+
+            <h2>What Can You Calculate?</h2>
+
+            <p><strong>1. Find X% of Y</strong></p>
+            <p>
+                Calculate a specific percentage of any number.
+                For example, 20% of 500 is 100.
+            </p>
+
+            <p><strong>2. Find What Percentage X Is of Y</strong></p>
+            <p>
+                Find the percentage relationship between two numbers.
+                For example, 80 is 40% of 200.
+            </p>
+
+            <p><strong>3. Percentage Increase or Decrease</strong></p>
+            <p>
+                Compare an original value with a new value to determine
+                the percentage increase or decrease.
+                For example, an increase from 500 to 600 is 20%.
+            </p>
+
+            <h2>Percentage Calculation Formulas</h2>
+
+            <ul>
+                <li>
+                    <strong>Percentage of a number:</strong>
+                    (Percentage ÷ 100) × Number
+                </li>
+                <li>
+                    <strong>Percentage relationship:</strong>
+                    (First Number ÷ Second Number) × 100
+                </li>
+                <li>
+                    <strong>Percentage change:</strong>
+                    ((New Value − Original Value) ÷ Original Value) × 100
+                </li>
+            </ul>
+
+            <h2>Why Use the UtilityForge Percentage Calculator?</h2>
+
+            <ul>
+                <li>Free and easy to use.</li>
+                <li>Three useful percentage calculation modes.</li>
+                <li>Instant results without manual calculations.</li>
+                <li>Works on desktop, tablet and mobile devices.</li>
+                <li>No registration required.</li>
+            </ul>
+
+        </section>
+
+        <a href="index.html" class="back-link">
+            ← Back to UtilityForge
+        </a>
+
+    </main>
+
+    <!-- SHARED FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    Utility<span>Forge</span>
+                </a>
+
+                <p>
+                    Free, simple and useful online tools
+                    for your everyday digital tasks.
+                </p>
+            </div>
+
+            <div class="footer-links">
+
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="contact.html">Contact Us</a>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Legal</h3>
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Use</a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 UtilityForge. All rights reserved.</p>
+            <p>Made with care · Free tools. Simple solutions.</p>
+        </div>
+
+    </footer>
+
+    <script src="percentage.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Free Online JSON Formatter & Validator | UtilityForge</title>
+
+    <meta name="description"
+        content="Use this free online JSON Formatter to format, validate and minify JSON data. Check JSON syntax, beautify messy code and copy the output instantly with UtilityForge.">
+
+    <meta name="robots" content="index, follow">
+
+    <meta name="theme-color" content="#0f172a">
+
+    <!-- Open Graph -->
+    <meta property="og:title"
+        content="Free JSON Formatter & Validator | UtilityForge">
+
+    <meta property="og:description"
+        content="Format, validate and minify JSON data instantly with our free online JSON tool.">
+
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- UtilityForge Favicon -->
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            Utility<span>Forge</span>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#json-tool">JSON Tool</a>
+        </nav>
+    </header>
+
+    <main class="calculator-page">
+
+        <div class="calculator-heading">
+
+            <span class="tag">DEVELOPER TOOLKIT</span>
+
+            <h1>JSON Formatter</h1>
+
+            <p>
+                Format, validate and minify your JSON data
+                quickly and easily.
+            </p>
+
+        </div>
+
+        <section class="calculator-box json-tool" id="json-tool">
+
+            <div class="json-editor-section">
+
+                <label for="jsonInput">Input JSON</label>
+
+                <textarea
+                    id="jsonInput"
+                    spellcheck="false"
+                    placeholder='Paste your JSON here...&#10;&#10;Example:&#10;{"name":"UtilityForge","tools":4}'
+                ></textarea>
+
+            </div>
+
+            <div class="json-actions">
+
+                <button class="primary-btn" id="formatBtn">
+                    Format JSON
+                </button>
+
+                <button class="json-secondary-btn" id="minifyBtn">
+                    Minify JSON
+                </button>
+
+                <button class="json-secondary-btn" id="validateBtn">
+                    Validate JSON
+                </button>
+
+            </div>
+
+            <div id="jsonStatus" class="json-status" role="status">
+                Ready. Enter your JSON data above.
+            </div>
+
+            <div class="json-editor-section output-section">
+
+                <div class="output-heading">
+                    <label for="jsonOutput">Output</label>
+
+                    <button class="copy-btn" id="copyBtn">
+                        Copy Output
+                    </button>
+                </div>
+
+                <textarea
+                    id="jsonOutput"
+                    spellcheck="false"
+                    placeholder="Your formatted JSON will appear here..."
+                    readonly
+                ></textarea>
+
+            </div>
+
+            <button class="clear-btn" id="clearBtn">
+                Clear All
+            </button>
+
+        </section>
+
+        <!-- JSON Formatter Information -->
+        <section class="tool-info">
+
+            <h2>About the JSON Formatter</h2>
+
+            <p>
+                The UtilityForge JSON Formatter is a free online
+                developer tool that helps you format, validate and
+                minify JSON data. Whether you are working with API
+                responses, configuration files or structured data,
+                this tool makes JSON easier to read and manage.
+            </p>
+
+            <h2>What Is JSON?</h2>
+
+            <p>
+                JSON stands for JavaScript Object Notation. It is
+                a lightweight data format commonly used to exchange
+                information between web applications, servers and APIs.
+                JSON uses key-value pairs and supports objects,
+                arrays, strings, numbers, booleans and null values.
+            </p>
+
+            <h2>What Can This JSON Formatter Do?</h2>
+
+            <p><strong>1. Format JSON</strong></p>
+
+            <p>
+                Beautify compact or messy JSON data by adding
+                proper indentation and line breaks, making the
+                structure easier to read.
+            </p>
+
+            <p><strong>2. Validate JSON</strong></p>
+
+            <p>
+                Check whether your JSON data follows valid JSON
+                syntax. This helps identify formatting and syntax
+                errors in your data.
+            </p>
+
+            <p><strong>3. Minify JSON</strong></p>
+
+            <p>
+                Remove unnecessary whitespace and line breaks
+                to produce a compact JSON output.
+            </p>
+
+            <h2>How to Use the JSON Formatter</h2>
+
+            <ul>
+                <li>Paste your JSON data into the input area.</li>
+                <li>Click Format JSON to beautify your data.</li>
+                <li>Click Validate JSON to check its syntax.</li>
+                <li>Click Minify JSON to create compact output.</li>
+                <li>Use Copy Output to copy the generated result.</li>
+                <li>Use Clear All to reset both input and output.</li>
+            </ul>
+
+            <h2>Why Use UtilityForge JSON Formatter?</h2>
+
+            <ul>
+                <li>Free online JSON formatting and validation.</li>
+                <li>Quickly beautify and minify JSON data.</li>
+                <li>Easy-to-use interface for developers and students.</li>
+                <li>No registration required.</li>
+                <li>Convenient copy and clear options.</li>
+            </ul>
+
+        </section>
+
+        <a href="index.html" class="back-link">
+            ← Back to UtilityForge
+        </a>
+
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    Utility<span>Forge</span>
+                </a>
+
+                <p>
+                    Free online tools designed to make everyday
+                    tasks faster, easier and simpler.
+                </p>
+            </div>
+
+            <div class="footer-links">
+
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="contact.html">Contact Us</a>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Legal</h3>
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Use</a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 UtilityForge. All rights reserved.</p>
+            <p>Free tools. Simple solutions.</p>
+        </div>
+
+    </footer>
+
+    <script src="json.js"></script>
+
+</body>
+</html>

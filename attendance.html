@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Free Attendance Calculator Online | UtilityForge</title>
+
+    <meta name="description"
+        content="Calculate your attendance percentage, required classes and safe bunk allowance online for free. Plan your attendance easily with UtilityForge.">
+
+    <link rel="canonical" href="https://YOUR-DOMAIN/attendance.html">
+    <meta name="robots" content="index, follow">
+
+    <meta name="theme-color" content="#0f172a">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Free Attendance Calculator Online | UtilityForge">
+    <meta property="og:description"
+        content="Calculate your attendance percentage, required classes and safe bunk allowance with this free online attendance calculator.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://YOUR-DOMAIN/attendance.html">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- UtilityForge Favicon -->
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            Utility<span>Forge</span>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#calculator">Calculator</a>
+        </nav>
+    </header>
+
+    <main class="calculator-page">
+
+        <div class="calculator-heading">
+
+            <span class="tag">STUDENT TOOLKIT</span>
+
+            <h1>Attendance Calculator</h1>
+
+            <p>
+                Calculate your attendance and plan your
+                classes smartly.
+            </p>
+
+        </div>
+
+        <section class="calculator-box" id="calculator">
+
+            <h2>Enter Your Attendance Details</h2>
+
+            <div class="form-group">
+
+                <label for="totalClasses">
+                    Total Classes Conducted
+                </label>
+
+                <input type="number"
+                       id="totalClasses"
+                       min="0"
+                       placeholder="Example: 100">
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="attendedClasses">
+                    Classes Attended
+                </label>
+
+                <input type="number"
+                       id="attendedClasses"
+                       min="0"
+                       placeholder="Example: 80">
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="targetAttendance">
+                    Target Attendance (%)
+                </label>
+
+                <input type="number"
+                       id="targetAttendance"
+                       min="0.01"
+                       max="100"
+                       value="75">
+
+            </div>
+
+            <button class="primary-btn calculate-btn"
+                    id="calculateBtn">
+
+                Calculate Attendance
+
+            </button>
+
+            <div id="result" class="result-box" hidden>
+
+                <h2>Your Attendance Results</h2>
+
+                <div class="result-item">
+                    <span>Current Attendance</span>
+                    <strong id="currentPercentage">0%</strong>
+                </div>
+
+                <div class="result-item">
+                    <span>Classes to attend continuously</span>
+                    <strong id="requiredClasses">0</strong>
+                </div>
+
+                <div class="result-item">
+                    <span>Classes you can miss</span>
+                    <strong id="safeBunks">0</strong>
+                </div>
+
+                <div class="result-item">
+                    <span>Attendance Status</span>
+                    <strong id="attendanceStatus">-</strong>
+                </div>
+
+                <p id="resultMessage"></p>
+
+            </div>
+
+        </section>
+
+        <section class="tool-info">
+
+            <h2>About the Attendance Calculator</h2>
+
+            <p>
+                The UtilityForge Attendance Calculator helps students
+                calculate their current attendance percentage and plan
+                their future classes. Enter the total classes conducted,
+                classes attended and your target attendance percentage
+                to get instant results.
+            </p>
+
+            <h2>How to Calculate Attendance Percentage?</h2>
+
+            <p>
+                Attendance percentage is calculated by dividing the
+                number of classes attended by the total classes conducted
+                and multiplying the result by 100.
+            </p>
+
+            <p>
+                <strong>Formula:</strong>
+                (Classes Attended ÷ Total Classes) × 100
+            </p>
+
+            <h2>Why Use This Calculator?</h2>
+
+            <ul>
+                <li>Calculate your current attendance percentage.</li>
+                <li>Find how many consecutive classes you need to attend.</li>
+                <li>Estimate how many classes you can safely miss.</li>
+                <li>Set your own target attendance percentage.</li>
+            </ul>
+
+        </section>
+
+        <a href="index.html" class="back-link">
+            ← Back to UtilityForge
+        </a>
+
+    </main>
+
+    <!-- SHARED FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    Utility<span>Forge</span>
+                </a>
+
+                <p>
+                    Free, simple and useful online tools
+                    for your everyday digital tasks.
+                </p>
+            </div>
+
+            <div class="footer-links">
+
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="contact.html">Contact Us</a>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Legal</h3>
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Use</a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 UtilityForge. All rights reserved.</p>
+            <p>Made with care · Free tools. Simple solutions.</p>
+        </div>
+
+    </footer>
+
+    <script src="attendance.js"></script>
+
+</body>
+</html>

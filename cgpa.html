@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Free CGPA & SGPA Calculator Online | UtilityForge</title>
+
+    <meta name="description"
+        content="Calculate your SGPA and CGPA online for free using subject credits and grade points. Get instant GPA results with this easy-to-use CGPA calculator by UtilityForge.">
+
+    <meta name="robots" content="index, follow">
+
+    <meta name="theme-color" content="#0f172a">
+
+    <!-- Open Graph -->
+    <meta property="og:title"
+        content="Free CGPA & SGPA Calculator | UtilityForge">
+
+    <meta property="og:description"
+        content="Calculate your semester SGPA and cumulative CGPA using credits and grade points. Free and easy to use.">
+
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- UtilityForge Favicon -->
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            Utility<span>Forge</span>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#cgpa-calculator">Calculator</a>
+        </nav>
+    </header>
+
+    <main class="calculator-page">
+
+        <div class="calculator-heading">
+
+            <span class="tag">STUDENT TOOLKIT</span>
+
+            <h1>CGPA & SGPA Calculator</h1>
+
+            <p>
+                Calculate your grade point average using
+                subject credits and grade points.
+            </p>
+
+        </div>
+
+        <section class="calculator-box" id="cgpa-calculator">
+
+            <h2>Enter Your Subject Details</h2>
+
+            <p class="cgpa-instructions">
+                Enter subjects from one semester for SGPA,
+                or all completed semesters for CGPA.
+            </p>
+
+            <div class="subject-header">
+                <span>Subject Name</span>
+                <span>Credits</span>
+                <span>Grade Points</span>
+                <span></span>
+            </div>
+
+            <div id="subjectContainer">
+
+                <!-- Subject rows will be added by JavaScript -->
+
+            </div>
+
+            <button type="button"
+                    class="add-subject-btn"
+                    id="addSubjectBtn">
+
+                + Add Subject
+
+            </button>
+
+            <div class="form-group cgpa-target">
+
+                <label for="gradeScale">
+                    Maximum Grade Point
+                </label>
+
+                <input type="number"
+                       id="gradeScale"
+                       min="1"
+                       max="100"
+                       value="10">
+
+            </div>
+
+            <button type="button"
+                    class="primary-btn calculate-btn"
+                    id="calculateCGPA">
+
+                Calculate GPA
+
+            </button>
+
+            <div class="result-box" id="cgpaResult" hidden>
+
+                <h2>Your Results</h2>
+
+                <div class="result-item">
+                    <span>Calculated GPA</span>
+                    <strong id="gpaAnswer">0.00</strong>
+                </div>
+
+                <div class="result-item">
+                    <span>Total Credits</span>
+                    <strong id="totalCredits">0</strong>
+                </div>
+
+                <div class="result-item">
+                    <span>Total Weighted Grade Points</span>
+                    <strong id="weightedPoints">0</strong>
+                </div>
+
+                <p id="gpaMessage"></p>
+
+            </div>
+
+        </section>
+
+        <!-- CGPA and SGPA Calculator Information -->
+        <section class="tool-info">
+
+            <h2>About the CGPA and SGPA Calculator</h2>
+
+            <p>
+                The UtilityForge CGPA and SGPA Calculator is a free
+                online tool designed to help students calculate
+                their academic grade point average using subject
+                credits and grade points. Enter your subject details
+                to calculate your semester GPA or cumulative GPA
+                quickly and easily.
+            </p>
+
+            <h2>What Is SGPA?</h2>
+
+            <p>
+                SGPA stands for Semester Grade Point Average.
+                It represents a student's academic performance
+                during a particular semester. To calculate SGPA,
+                enter the subjects, credits and grade points
+                from that semester.
+            </p>
+
+            <h2>What Is CGPA?</h2>
+
+            <p>
+                CGPA stands for Cumulative Grade Point Average.
+                It represents a student's overall academic
+                performance across multiple semesters.
+                You can calculate it by entering the subjects
+                from all completed semesters, along with
+                their credits and grade points.
+            </p>
+
+            <h2>CGPA and SGPA Calculation Formula</h2>
+
+            <p>
+                Both SGPA and CGPA are generally calculated
+                using a credit-weighted average of grade points.
+            </p>
+
+            <p>
+                <strong>Formula:</strong>
+            </p>
+
+            <p>
+                GPA = Sum of (Credits × Grade Points)
+                ÷ Total Credits
+            </p>
+
+            <h2>How to Use This Calculator</h2>
+
+            <ul>
+                <li>Add your subjects using the Add Subject button.</li>
+                <li>Enter the credit value for each subject.</li>
+                <li>Enter the corresponding grade points.</li>
+                <li>Set the maximum grade point scale.</li>
+                <li>Click Calculate GPA to see your result.</li>
+            </ul>
+
+            <h2>Why Use the UtilityForge CGPA Calculator?</h2>
+
+            <ul>
+                <li>Calculate SGPA for individual semesters.</li>
+                <li>Calculate CGPA across completed semesters.</li>
+                <li>Support different maximum grade point scales.</li>
+                <li>Get instant results with total credits.</li>
+                <li>Free to use without registration.</li>
+            </ul>
+
+        </section>
+
+        <a href="index.html" class="back-link">
+            ← Back to UtilityForge
+        </a>
+
+    </main>
+
+    <!-- SHARED FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    Utility<span>Forge</span>
+                </a>
+
+                <p>
+                    Free, simple and useful online tools
+                    for your everyday digital tasks.
+                </p>
+            </div>
+
+            <div class="footer-links">
+
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="contact.html">Contact Us</a>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Legal</h3>
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Use</a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 UtilityForge. All rights reserved.</p>
+            <p>Made with care · Free tools. Simple solutions.</p>
+        </div>
+
+    </footer>
+
+    <script src="cgpa.js"></script>
+
+</body>
+</html>
