@@ -3,43 +3,34 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
     <url>
-        <loc>https://YOUR-DOMAIN/</loc>
+        <loc>https://utilityforge-1ol.pages.dev/</loc>
     </url>
-
     <url>
-        <loc>https://YOUR-DOMAIN/attendance.html</loc>
+        <loc>https://utilityforge-1ol.pages.dev/attendance</loc>
     </url>
-
     <url>
-        <loc>https://YOUR-DOMAIN/percentage.html</loc>
+        <loc>https://utilityforge-1ol.pages.dev/percentage</loc>
     </url>
-
     <url>
-        <loc>https://YOUR-DOMAIN/cgpa.html</loc>
+        <loc>https://utilityforge-1ol.pages.dev/cgpa</loc>
     </url>
-
     <url>
-        <loc>https://YOUR-DOMAIN/json.html</loc>
+        <loc>https://utilityforge-1ol.pages.dev/json</loc>
     </url>
-
     <url>
-        <loc>https://YOUR-DOMAIN/image-compressor.html</loc>
+        <loc>https://utilityforge-1ol.pages.dev/image-compressor</loc>
     </url>
-
     <url>
-        <loc>https://YOUR-DOMAIN/about.html</loc>
+        <loc>https://utilityforge-1ol.pages.dev/about</loc>
     </url>
-
     <url>
-        <loc>https://YOUR-DOMAIN/contact.html</loc>
+        <loc>https://utilityforge-1ol.pages.dev/contact</loc>
     </url>
-
     <url>
-        <loc>https://YOUR-DOMAIN/privacy-policy.html</loc>
+        <loc>https://utilityforge-1ol.pages.dev/privacy-policy</loc>
     </url>
-
     <url>
-        <loc>https://YOUR-DOMAIN/terms.html</loc>
+        <loc>https://utilityforge-1ol.pages.dev/terms</loc>
     </url>
 
 </urlset>
