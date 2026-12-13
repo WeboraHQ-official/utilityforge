@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Free QR Code Generator | UFoundTools</title>
+
+    <meta name="description"
+        content="Generate free QR codes for websites, text and more. Customize QR code colors and download your QR code as a PNG image using UFoundTools.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">UFoundTools</a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="developer-tools.html">All Tools</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="qr-container">
+
+        <div class="qr-tool">
+
+            <h1>QR Code Generator</h1>
+
+            <p class="qr-description">
+                Generate free QR codes for websites, text and other information.
+            </p>
+
+            <div class="qr-input-section">
+
+                <label for="qrText">Enter Text or Website URL</label>
+
+                <textarea id="qrText"
+                    placeholder="Enter your website URL or text here..."></textarea>
+
+                <div class="qr-customization">
+
+                    <div class="qr-option">
+                        <label for="qrSize">QR Code Size</label>
+
+                        <select id="qrSize">
+                            <option value="128">128 × 128</option>
+                            <option value="200">200 × 200</option>
+                            <option value="256" selected>256 × 256</option>
+                            <option value="300">300 × 300</option>
+                            <option value="400">400 × 400</option>
+                            <option value="512">512 × 512</option>
+                        </select>
+                    </div>
+
+                    <div class="qr-option">
+                        <label for="qrColor">QR Code Color</label>
+
+                        <input type="color" id="qrColor" value="#000000">
+                    </div>
+
+                    <div class="qr-option">
+                        <label for="qrBackground">Background Color</label>
+
+                        <input type="color" id="qrBackground" value="#ffffff">
+                    </div>
+
+                </div>
+
+                <button id="generateQR" class="qr-generate-btn">
+                    Generate QR Code
+                </button>
+
+                <button id="clearQR" class="qr-clear-btn">
+                    Clear
+                </button>
+
+                <p id="qrStatus" class="qr-status"></p>
+
+            </div>
+
+            <div class="qr-result-section" id="qrResultSection">
+
+                <h2>Your QR Code</h2>
+
+                <div id="qrOutput"></div>
+
+                <button id="downloadQR" class="qr-download-btn">
+                    Download PNG
+                </button>
+
+            </div>
+
+            <p class="qr-privacy">
+                Your entered information is processed in your browser.
+            </p>
+
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 UFoundTools. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="qr-code-generator.js"></script>
+
+</body>
+
+</html>

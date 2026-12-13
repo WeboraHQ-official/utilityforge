@@ -1,0 +1,302 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Split PDF Online for Free | UFoundTools</title>
+
+    <meta name="description"
+        content="Split PDF files online for free. Extract selected pages, page ranges or every page into separate PDF files with UFoundTools.">
+
+    <link rel="canonical" href="https://ufoundtools.pages.dev/split-pdf">
+
+    <meta property="og:title" content="Split PDF Online | UFoundTools">
+    <meta property="og:description"
+        content="Extract selected pages or split PDF documents into separate files for free.">
+    <meta property="og:url" content="https://ufoundtools.pages.dev/split-pdf">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- PDF-lib -->
+    <script
+        src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"
+        defer>
+    </script>
+
+    <!-- JSZip -->
+    <script
+        src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"
+        defer>
+    </script>
+
+    <script src="script.js" defer></script>
+    <script src="split-pdf.js" defer></script>
+
+</head>
+
+<body>
+
+    <header class="header">
+
+        <div class="container">
+
+            <a href="index.html" class="logo">UFoundTools</a>
+
+            <nav class="nav">
+                <a href="index.html">Home</a>
+                <a href="pdf-tools.html">PDF Tools</a>
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main class="spdf-page">
+
+        <div class="spdf-container">
+
+            <div class="spdf-heading">
+
+                <h1>Split PDF Files</h1>
+
+                <p>
+                    Extract specific pages, separate page ranges,
+                    or split your PDF into individual pages.
+                </p>
+
+            </div>
+
+
+            <!-- Upload -->
+
+            <section class="spdf-card">
+
+                <div class="spdf-upload" id="spdfUpload">
+
+                    <div class="spdf-upload-icon">📄</div>
+
+                    <h2>Upload Your PDF</h2>
+
+                    <p>
+                        Drag and drop your PDF here or browse your files.
+                    </p>
+
+                    <input
+                        type="file"
+                        id="spdfFileInput"
+                        accept="application/pdf,.pdf"
+                        hidden
+                    >
+
+                    <button
+                        type="button"
+                        class="spdf-button"
+                        id="spdfBrowseButton"
+                    >
+                        Choose PDF File
+                    </button>
+
+                    <small>PDF only · Maximum file size: 30 MB</small>
+
+                </div>
+
+
+                <!-- File Information -->
+
+                <div class="spdf-file-info" id="spdfFileInfo" hidden>
+
+                    <div class="spdf-file-icon">📄</div>
+
+                    <div class="spdf-file-details">
+
+                        <strong id="spdfFileName"></strong>
+
+                        <small id="spdfPageCount"></small>
+
+                    </div>
+
+                    <button
+                        type="button"
+                        class="spdf-remove-button"
+                        id="spdfRemoveButton"
+                    >
+                        ✕
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <!-- Split Settings -->
+
+            <section class="spdf-card spdf-settings" id="spdfSettings" hidden>
+
+                <h2>Choose How to Split</h2>
+
+
+                <div class="spdf-mode-option">
+
+                    <label class="spdf-radio-option">
+
+                        <input
+                            type="radio"
+                            name="spdfMode"
+                            value="selected"
+                            checked
+                        >
+
+                        <span>
+                            <strong>Extract Selected Pages</strong>
+                            <small>Choose specific pages or page ranges.</small>
+                        </span>
+
+                    </label>
+
+
+                    <label class="spdf-radio-option">
+
+                        <input
+                            type="radio"
+                            name="spdfMode"
+                            value="individual"
+                        >
+
+                        <span>
+                            <strong>Split Every Page</strong>
+                            <small>Save each page as a separate PDF file.</small>
+                        </span>
+
+                    </label>
+
+                </div>
+
+
+                <!-- Selected Pages -->
+
+                <div class="spdf-selection" id="spdfSelection">
+
+                    <label for="spdfPageInput">
+                        Enter page numbers or ranges
+                    </label>
+
+                    <input
+                        type="text"
+                        id="spdfPageInput"
+                        placeholder="Example: 1, 3, 5-8, 10"
+                    >
+
+                    <small>
+                        Separate pages with commas. Use a hyphen for ranges.
+                        Example: 1, 3-5, 8
+                    </small>
+
+                </div>
+
+
+                <div class="spdf-example">
+
+                    <strong>Example:</strong>
+
+                    <p>
+                        Entering <b>1, 3-5, 8</b> will create three PDF files:
+                    </p>
+
+                    <ul>
+                        <li>Pages 1, 3, 4 and 5 together in one PDF.</li>
+                        <li>Page 8 in another PDF.</li>
+                    </ul>
+
+                </div>
+
+
+                <button
+                    type="button"
+                    class="spdf-button spdf-split-button"
+                    id="spdfSplitButton"
+                >
+                    Split PDF
+                </button>
+
+                <p
+                    class="spdf-status"
+                    id="spdfStatus"
+                    role="status"
+                    aria-live="polite"
+                ></p>
+
+            </section>
+
+
+            <!-- Results -->
+
+            <section class="spdf-card spdf-results" id="spdfResults" hidden>
+
+                <div class="spdf-results-heading">
+
+                    <h2>Split Results</h2>
+
+                    <button
+                        type="button"
+                        class="spdf-button"
+                        id="spdfDownloadAll"
+                    >
+                        Download All ZIP
+                    </button>
+
+                </div>
+
+                <p class="spdf-result-info" id="spdfResultInfo"></p>
+
+                <div class="spdf-result-list" id="spdfResultList"></div>
+
+            </section>
+
+
+            <!-- Privacy -->
+
+            <div class="spdf-privacy">
+
+                🔒 Your PDF files are processed locally in your browser.
+                They are not uploaded to our servers.
+
+            </div>
+
+
+            <!-- About -->
+
+            <section class="spdf-about">
+
+                <h2>How to Split PDF Files?</h2>
+
+                <ol>
+                    <li>Upload your PDF document.</li>
+                    <li>Choose selected pages or split every page.</li>
+                    <li>Enter your desired page numbers or ranges if needed.</li>
+                    <li>Click Split PDF.</li>
+                    <li>Download individual files or all files as a ZIP.</li>
+                </ol>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <footer class="footer">
+
+        <div class="container">
+            <p>© 2026 UFoundTools. All rights reserved.</p>
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

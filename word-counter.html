@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Word Counter Online Free | UFoundTools</title>
+    <meta name="description" content="Count words, characters, sentences and paragraphs online for free. Get live text statistics and estimated reading time with UFoundTools.">
+    <link rel="canonical" href="https://ufoundtools.pages.dev/word-counter">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">UFoundTools</a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="developer-tools.html">All Tools</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="wc-page">
+
+        <a href="developer-tools.html" class="wc-back-link">
+            ← Back to Text & Developer Tools
+        </a>
+
+        <div class="wc-heading">
+            <h1>Word Counter</h1>
+            <p>Count words, characters, sentences and more in your text.</p>
+        </div>
+
+        <section class="wc-container">
+
+            <div class="wc-editor-heading">
+                <h2>Your Text</h2>
+
+                <div class="wc-actions">
+                    <button type="button" id="wcCopyBtn" class="wc-copy-btn">
+                        Copy Text
+                    </button>
+
+                    <button type="button" id="wcClearBtn" class="wc-clear-btn">
+                        Clear
+                    </button>
+                </div>
+            </div>
+
+            <textarea
+                id="wcTextInput"
+                class="wc-textarea"
+                placeholder="Start typing or paste your text here..."
+                spellcheck="true"
+            ></textarea>
+
+            <div class="wc-editor-footer">
+                <span id="wcInputStatus">Start typing to see your statistics.</span>
+                <span id="wcCharLimit">Live counting</span>
+            </div>
+
+            <div class="wc-stats-heading">
+                <h2>Text Statistics</h2>
+                <span>Updates automatically</span>
+            </div>
+
+            <div class="wc-stats-grid">
+
+                <div class="wc-stat-card">
+                    <span class="wc-stat-icon">📝</span>
+                    <span class="wc-stat-label">Words</span>
+                    <strong id="wcWords">0</strong>
+                </div>
+
+                <div class="wc-stat-card">
+                    <span class="wc-stat-icon">🔠</span>
+                    <span class="wc-stat-label">Characters</span>
+                    <strong id="wcCharacters">0</strong>
+                </div>
+
+                <div class="wc-stat-card">
+                    <span class="wc-stat-icon">↔️</span>
+                    <span class="wc-stat-label">Characters Without Spaces</span>
+                    <strong id="wcCharactersNoSpaces">0</strong>
+                </div>
+
+                <div class="wc-stat-card">
+                    <span class="wc-stat-icon">📄</span>
+                    <span class="wc-stat-label">Sentences</span>
+                    <strong id="wcSentences">0</strong>
+                </div>
+
+                <div class="wc-stat-card">
+                    <span class="wc-stat-icon">📚</span>
+                    <span class="wc-stat-label">Paragraphs</span>
+                    <strong id="wcParagraphs">0</strong>
+                </div>
+
+                <div class="wc-stat-card">
+                    <span class="wc-stat-icon">⏱️</span>
+                    <span class="wc-stat-label">Reading Time</span>
+                    <strong id="wcReadingTime">0 min</strong>
+                </div>
+
+            </div>
+
+            <div class="wc-reading-note">
+                <strong>Reading time:</strong>
+                Estimated using an average reading speed of 200 words per minute.
+            </div>
+
+            <div class="wc-status" id="wcStatus" role="status" aria-live="polite"></div>
+
+        </section>
+
+        <p class="wc-privacy-note">
+            🔒 Your text is processed directly in your browser.
+            It is not uploaded to UFoundTools servers.
+        </p>
+
+    </main>
+
+    <script src="script.js"></script>
+    <script src="word-counter.js"></script>
+
+</body>
+</html>

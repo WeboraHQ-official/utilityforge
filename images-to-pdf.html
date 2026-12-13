@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Images to PDF Converter Online | UFoundTools</title>
+
+    <meta name="description"
+        content="Convert multiple JPG, PNG and WebP images into a single PDF document for free. Choose and edit the page order with UFoundTools.">
+
+    <link rel="canonical" href="https://ufoundtools.pages.dev/images-to-pdf">
+
+    <meta property="og:title" content="Images to PDF Converter | UFoundTools">
+    <meta property="og:description"
+        content="Convert multiple images into one PDF and customize their page order.">
+    <meta property="og:url" content="https://ufoundtools.pages.dev/images-to-pdf">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
+    <script src="script.js" defer></script>
+    <script src="images-to-pdf.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">UFoundTools</a>
+
+            <nav class="nav">
+                <a href="index.html">Home</a>
+                <a href="pdf-tools.html">PDF Tools</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="itp-page">
+
+        <div class="itp-container">
+
+            <div class="itp-heading">
+                <h1>Images to PDF Converter</h1>
+
+                <p>
+                    Convert multiple JPG, PNG and WebP images into
+                    a single PDF document. Customize the page order
+                    before downloading.
+                </p>
+            </div>
+
+            <!-- Upload Section -->
+            <section class="itp-card">
+
+                <div class="itp-upload" id="itpUpload">
+
+                    <div class="itp-upload-icon">📁</div>
+
+                    <h2>Upload Your Images</h2>
+
+                    <p>Drag and drop your images here or browse files</p>
+
+                    <input
+                        type="file"
+                        id="itpFileInput"
+                        accept="image/jpeg,image/png,image/webp"
+                        multiple
+                        hidden
+                    >
+
+                    <button class="itp-button" id="itpBrowseButton" type="button">
+                        Choose Images
+                    </button>
+
+                    <small>
+                        JPG, PNG and WebP · Maximum 20 images · 20 MB per image
+                    </small>
+
+                </div>
+
+                <!-- Selected Images -->
+                <div class="itp-images-section" id="itpImagesSection" hidden>
+
+                    <div class="itp-section-heading">
+                        <h2>Selected Images</h2>
+
+                        <button class="itp-clear-button" id="itpClearButton" type="button">
+                            Clear All
+                        </button>
+                    </div>
+
+                    <p class="itp-order-info">
+                        Edit the PDF page number for each image.
+                        Images will appear in ascending page-number order.
+                    </p>
+
+                    <div class="itp-image-grid" id="itpImageGrid"></div>
+
+                    <p class="itp-image-count" id="itpImageCount"></p>
+
+                </div>
+
+            </section>
+
+            <!-- PDF Settings -->
+            <section class="itp-card itp-settings" id="itpSettings" hidden>
+
+                <h2>PDF Settings</h2>
+
+                <div class="itp-settings-grid">
+
+                    <div class="itp-setting">
+                        <label for="itpPageSize">Page Size</label>
+
+                        <select id="itpPageSize">
+                            <option value="a4">A4</option>
+                            <option value="letter">Letter</option>
+                        </select>
+                    </div>
+
+                    <div class="itp-setting">
+                        <label for="itpOrientation">Orientation</label>
+
+                        <select id="itpOrientation">
+                            <option value="portrait">Portrait</option>
+                            <option value="landscape">Landscape</option>
+                        </select>
+                    </div>
+
+                    <div class="itp-setting">
+                        <label for="itpMargin">Page Margin (mm)</label>
+
+                        <input
+                            type="number"
+                            id="itpMargin"
+                            min="0"
+                            max="30"
+                            value="10"
+                        >
+                    </div>
+
+                </div>
+
+                <div class="itp-info">
+                    Each image will be placed on a separate PDF page.
+                    Images will automatically fit inside the selected page size.
+                </div>
+
+                <button class="itp-button itp-convert-button" id="itpConvertButton" type="button">
+                    Convert to PDF
+                </button>
+
+                <p class="itp-status" id="itpStatus" role="status" aria-live="polite"></p>
+
+            </section>
+
+            <!-- Privacy Note -->
+            <div class="itp-privacy">
+                🔒 Your images are processed locally in your browser.
+                They are not uploaded to our servers.
+            </div>
+
+            <!-- About -->
+            <section class="itp-about">
+
+                <h2>How to Convert Images to PDF?</h2>
+
+                <ol>
+                    <li>Select or drag and drop your images.</li>
+                    <li>Edit the PDF page number for each image if needed.</li>
+                    <li>Choose your preferred page size and orientation.</li>
+                    <li>Set the page margin.</li>
+                    <li>Click Convert to PDF and download your document.</li>
+                </ol>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 UFoundTools. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

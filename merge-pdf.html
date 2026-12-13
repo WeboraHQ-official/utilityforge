@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Merge PDF Files Online for Free | UFoundTools</title>
+
+    <meta name="description"
+        content="Merge multiple PDF files into one document for free. Arrange PDF order, remove files and download your combined PDF with UFoundTools.">
+
+    <link rel="canonical" href="https://ufoundtools.pages.dev/merge-pdf">
+
+    <meta property="og:title" content="Merge PDF Files | UFoundTools">
+    <meta property="og:description"
+        content="Combine multiple PDF files into one document for free.">
+    <meta property="og:url" content="https://ufoundtools.pages.dev/merge-pdf">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- PDF-lib library -->
+    <script
+        src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"
+        defer>
+    </script>
+
+    <!-- Website effects -->
+    <script src="script.js" defer></script>
+
+    <!-- Tool JavaScript -->
+    <script src="merge-pdf.js" defer></script>
+
+</head>
+
+<body>
+
+    <header class="header">
+
+        <div class="container">
+
+            <a href="index.html" class="logo">UFoundTools</a>
+
+            <nav class="nav">
+                <a href="index.html">Home</a>
+                <a href="pdf-tools.html">PDF Tools</a>
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main class="mpdf-page">
+
+        <div class="mpdf-container">
+
+            <!-- Heading -->
+
+            <div class="mpdf-heading">
+
+                <h1>Merge PDF Files</h1>
+
+                <p>
+                    Combine multiple PDF documents into one file.
+                    Arrange their order and download your merged PDF.
+                </p>
+
+            </div>
+
+
+            <!-- Upload Section -->
+
+            <section class="mpdf-card">
+
+                <div class="mpdf-upload" id="mpdfUpload">
+
+                    <div class="mpdf-upload-icon">📄</div>
+
+                    <h2>Upload Your PDF Files</h2>
+
+                    <p>
+                        Drag and drop your PDF files here or browse files.
+                    </p>
+
+                    <input
+                        type="file"
+                        id="mpdfFileInput"
+                        accept="application/pdf,.pdf"
+                        multiple
+                        hidden
+                    >
+
+                    <button
+                        type="button"
+                        class="mpdf-button"
+                        id="mpdfBrowseButton"
+                    >
+                        Choose PDF Files
+                    </button>
+
+                    <small>
+                        PDF files only · Maximum 20 files · 30 MB per file
+                    </small>
+
+                </div>
+
+
+                <!-- Selected Files -->
+
+                <div class="mpdf-files-section" id="mpdfFilesSection" hidden>
+
+                    <div class="mpdf-section-heading">
+
+                        <h2>Selected PDF Files</h2>
+
+                        <button
+                            type="button"
+                            class="mpdf-clear-button"
+                            id="mpdfClearButton"
+                        >
+                            Clear All
+                        </button>
+
+                    </div>
+
+                    <p class="mpdf-order-info">
+                        Use the arrow buttons to arrange the PDFs in your
+                        preferred order. The first file will appear first
+                        in the merged document.
+                    </p>
+
+                    <div class="mpdf-file-list" id="mpdfFileList"></div>
+
+                    <p class="mpdf-file-count" id="mpdfFileCount"></p>
+
+                </div>
+
+            </section>
+
+
+            <!-- Merge Settings -->
+
+            <section
+                class="mpdf-card mpdf-settings"
+                id="mpdfSettings"
+                hidden
+            >
+
+                <h2>Merge Settings</h2>
+
+                <div class="mpdf-info">
+                    All pages from each PDF will be preserved and added
+                    in the order shown above.
+                </div>
+
+                <button
+                    type="button"
+                    class="mpdf-button mpdf-merge-button"
+                    id="mpdfMergeButton"
+                >
+                    Merge PDF Files
+                </button>
+
+                <p
+                    class="mpdf-status"
+                    id="mpdfStatus"
+                    role="status"
+                    aria-live="polite"
+                ></p>
+
+            </section>
+
+
+            <!-- Privacy Note -->
+
+            <div class="mpdf-privacy">
+
+                🔒 Your PDF files are processed locally in your browser.
+                They are not uploaded to our servers.
+
+            </div>
+
+
+            <!-- About Section -->
+
+            <section class="mpdf-about">
+
+                <h2>How to Merge PDF Files?</h2>
+
+                <ol>
+
+                    <li>Select or drag and drop multiple PDF files.</li>
+
+                    <li>Arrange the files using the up and down buttons.</li>
+
+                    <li>Click Merge PDF Files.</li>
+
+                    <li>Download your combined PDF document.</li>
+
+                </ol>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <p>© 2026 UFoundTools. All rights reserved.</p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

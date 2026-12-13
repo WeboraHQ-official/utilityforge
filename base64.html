@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Base64 Encoder & Decoder Online Free | UFoundTools</title>
+
+    <meta name="description"
+        content="Encode text into Base64 or decode Base64 into readable text with this free online Base64 encoder and decoder.">
+
+    <meta name="robots" content="index, follow">
+
+    <link rel="canonical" href="https://ufoundtools.pages.dev/base64">
+
+    <meta name="theme-color" content="#0f172a">
+
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">UFoundTools</a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="developer-tools.html">All Tools</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="b64-page">
+
+        <a href="developer-tools.html" class="b64-back-link">
+            ← Back to Text & Developer Tools
+        </a>
+
+        <div class="b64-heading">
+            <h1>Base64 Encoder & Decoder</h1>
+            <p>Encode text into Base64 or decode Base64 into readable text.</p>
+        </div>
+
+        <section class="b64-container">
+
+            <div class="b64-section-heading">
+                <h2>Input Text</h2>
+
+                <button type="button" id="b64ClearBtn" class="b64-clear-btn">
+                    Clear
+                </button>
+            </div>
+
+            <textarea
+                id="b64Input"
+                class="b64-textarea"
+                placeholder="Enter your text or Base64 string here..."
+                spellcheck="false"
+            ></textarea>
+
+            <div class="b64-input-info">
+                <span id="b64InputCount">0 characters</span>
+            </div>
+
+            <div class="b64-action-buttons">
+
+                <button type="button" id="b64EncodeBtn" class="b64-action-btn">
+                    Encode to Base64
+                </button>
+
+                <button type="button" id="b64DecodeBtn" class="b64-action-btn b64-secondary-btn">
+                    Decode from Base64
+                </button>
+
+            </div>
+
+            <div class="b64-section-heading b64-output-heading">
+                <h2>Output</h2>
+
+                <button type="button" id="b64CopyBtn" class="b64-copy-btn">
+                    Copy Result
+                </button>
+            </div>
+
+            <textarea
+                id="b64Output"
+                class="b64-textarea b64-output"
+                placeholder="Your result will appear here..."
+                readonly
+                spellcheck="false"
+            ></textarea>
+
+            <div class="b64-input-info">
+                <span id="b64OutputCount">0 characters</span>
+            </div>
+
+            <div class="b64-status" id="b64Status" role="status" aria-live="polite"></div>
+
+        </section>
+
+        <p class="b64-privacy-note">
+            🔒 Your text is processed directly in your browser.
+            It is not uploaded to UFoundTools servers.
+        </p>
+
+    </main>
+
+    <script src="script.js"></script>
+    <script src="base64.js"></script>
+
+</body>
+
+</html>

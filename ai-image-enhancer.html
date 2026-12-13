@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Free AI Image Enhancer | UFoundTools</title>
+
+    <meta name="description"
+        content="Enhance image quality and upscale images by 2x using AI. Free browser-based AI image enhancement with UFoundTools.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- TensorFlow.js -->
+    <script defer src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+
+    <!-- UpscalerJS ESRGAN-Medium 2x AI Model -->
+    <script defer src="https://cdn.jsdelivr.net/npm/@upscalerjs/esrgan-medium@latest/dist/umd/2x.min.js"></script>
+
+    <!-- UpscalerJS -->
+    <script defer src="https://cdn.jsdelivr.net/npm/upscaler@latest/dist/browser/umd/upscaler.min.js"></script>
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://ufoundtools.pages.dev/ai-image-enhancer.html">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="header">
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">UFoundTools</a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="index.html">All Categories</a>
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Main Tool -->
+    <main class="aie-container">
+
+        <div class="aie-tool">
+
+            <h1>AI Image Enhancer</h1>
+
+            <p class="aie-description">
+                Improve image resolution with AI-powered 2x upscaling.
+            </p>
+
+
+            <!-- Upload Section -->
+            <div class="aie-upload-section" id="aieUploadSection">
+
+                <div class="aie-upload-icon">✨</div>
+
+                <h3>Upload Your Image</h3>
+
+                <p>Choose a JPG, PNG or WebP image</p>
+
+                <input
+                    type="file"
+                    id="aieFile"
+                    accept="image/jpeg,image/png,image/webp"
+                    hidden
+                >
+
+                <button id="aieSelectBtn" class="aie-select-btn">
+                    Select Image
+                </button>
+
+                <p class="aie-upload-limit">
+                    Maximum file size: 10 MB | Supports images up to 12 megapixels
+                </p>
+
+            </div>
+
+
+            <!-- File Information -->
+            <div class="aie-file-info" id="aieFileInfo">
+
+                <p id="aieFileName"></p>
+
+                <p id="aieFileSize"></p>
+
+                <p id="aieDimensions"></p>
+
+                <button id="aieRemoveBtn" class="aie-remove-btn">
+                    Remove Image
+                </button>
+
+            </div>
+
+
+            <!-- Enhancement Button -->
+            <div class="aie-action-section" id="aieActionSection">
+
+                <button id="aieEnhanceBtn" class="aie-enhance-btn">
+                    ✨ Enhance Image with AI
+                </button>
+
+            </div>
+
+
+            <!-- Processing Section -->
+            <div class="aie-progress-section" id="aieProgressSection">
+
+                <div class="aie-spinner"></div>
+
+                <h3 id="aieProgressTitle">
+                    Loading AI Model...
+                </h3>
+
+                <p id="aieProgressText">
+                    Please wait. The AI model may take some time to load.
+                </p>
+
+            </div>
+
+
+            <!-- Result Section -->
+            <div class="aie-result-section" id="aieResultSection">
+
+                <h2>Image Enhancement Complete!</h2>
+
+                <div class="aie-preview-grid">
+
+                    <!-- Original Image -->
+                    <div class="aie-preview-card">
+
+                        <h3>Original Image</h3>
+
+                        <img
+                            id="aieOriginalPreview"
+                            alt="Original image"
+                        >
+
+                        <p id="aieOriginalSize"></p>
+
+                    </div>
+
+
+                    <!-- Enhanced Image -->
+                    <div class="aie-preview-card">
+
+                        <h3>Enhanced Image</h3>
+
+                        <img
+                            id="aieEnhancedPreview"
+                            alt="AI enhanced image"
+                        >
+
+                        <p id="aieEnhancedSize"></p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Download Button -->
+                <button id="aieDownloadBtn" class="aie-download-btn">
+                    Download Enhanced Image
+                </button>
+
+
+                <!-- Image Lightbox -->
+                <div class="aie-lightbox" id="aieLightbox">
+
+                    <button class="aie-lightbox-close" id="aieLightboxClose"
+                        aria-label="Close image viewer">
+                        &times;
+                    </button>
+
+                    <div class="aie-lightbox-content">
+
+                        <h3 id="aieLightboxTitle">Original Image</h3>
+
+                        <div class="aie-lightbox-image-wrapper">
+
+                            <button class="aie-lightbox-arrow aie-lightbox-prev"
+                                id="aieLightboxPrev" aria-label="Previous image">
+                                &#10094;
+                            </button>
+
+                            <img id="aieLightboxImage" alt="Expanded image preview">
+
+                            <button class="aie-lightbox-arrow aie-lightbox-next"
+                                id="aieLightboxNext" aria-label="Next image">
+                                &#10095;
+                            </button>
+
+                        </div>
+
+                        <div class="aie-lightbox-controls">
+
+                            <button id="aieLightboxOriginal" class="aie-lightbox-tab">
+                                Original
+                            </button>
+
+                            <button id="aieLightboxEnhanced" class="aie-lightbox-tab">
+                                AI Enhanced
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Status -->
+            <p id="aieStatus" class="aie-status"></p>
+
+
+            <!-- Privacy Notice -->
+            <p class="aie-privacy">
+                Your image is processed directly in your browser.
+                The AI model is downloaded from a CDN.
+            </p>
+
+        </div>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <p>© 2026 UFoundTools. All rights reserved.</p>
+
+    </footer>
+
+
+    <!-- Website JavaScript -->
+    <script defer src="script.js"></script>
+
+    <!-- AI Image Enhancer JavaScript -->
+    <script defer src="ai-image-enhancer.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>URL Encoder & Decoder | UFoundTools</title>
+
+    <meta name="description"
+        content="Free online URL Encoder and Decoder. Encode special characters for URLs or decode URL-encoded text instantly.">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <script src="url-encoder.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">UFoundTools</a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="developer-tools.html">All Tools</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="ue-container">
+
+        <div class="ue-heading">
+            <h1>URL Encoder & Decoder</h1>
+            <p>Encode and decode URLs and special characters instantly.</p>
+        </div>
+
+        <div class="ue-tool">
+
+            <div class="ue-mode">
+                <button id="encodeMode" class="ue-mode-btn active">
+                    Encode URL
+                </button>
+
+                <button id="decodeMode" class="ue-mode-btn">
+                    Decode URL
+                </button>
+            </div>
+
+            <div class="ue-section">
+                <label for="ueInput" id="inputLabel">Enter text to encode</label>
+
+                <textarea id="ueInput"
+                    placeholder="Enter your text or URL here..."
+                    spellcheck="false"></textarea>
+
+                <div class="ue-input-info">
+                    <span id="inputCount">0 characters</span>
+                    <button id="clearInput" class="ue-text-btn">Clear</button>
+                </div>
+            </div>
+
+            <button id="convertBtn" class="ue-convert-btn">
+                Encode URL
+            </button>
+
+            <div class="ue-section">
+                <div class="ue-output-heading">
+                    <label for="ueOutput">Result</label>
+                    <button id="copyOutput" class="ue-text-btn">Copy Result</button>
+                </div>
+
+                <textarea id="ueOutput"
+                    placeholder="Your result will appear here..."
+                    readonly
+                    spellcheck="false"></textarea>
+
+                <div class="ue-input-info">
+                    <span id="outputCount">0 characters</span>
+                </div>
+            </div>
+
+            <p id="ueStatus" class="ue-status">
+                Enter text above to get started.
+            </p>
+
+        </div>
+
+        <div class="ue-info">
+            <h2>What is URL Encoding?</h2>
+            <p>
+                URL encoding converts special characters into a format that
+                can safely be used in URLs. For example, a space becomes
+                <strong>%20</strong>.
+            </p>
+
+            <h2>What is URL Decoding?</h2>
+            <p>
+                URL decoding converts encoded characters back into their
+                original readable form.
+            </p>
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 UFoundTools. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

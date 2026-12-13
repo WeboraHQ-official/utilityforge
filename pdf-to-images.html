@@ -1,0 +1,335 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PDF to Images Converter Online | UFoundTools</title>
+
+    <meta name="description"
+        content="Convert PDF pages into JPG or PNG images for free. Preview, download individual pages or download all images in a ZIP file with UFoundTools.">
+
+    <link rel="canonical" href="https://ufoundtools.pages.dev/pdf-to-images">
+
+    <meta property="og:title" content="PDF to Images Converter | UFoundTools">
+    <meta property="og:description"
+        content="Convert PDF pages into JPG and PNG images for free.">
+    <meta property="og:url" content="https://ufoundtools.pages.dev/pdf-to-images">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- PDF.js library -->
+    <script
+        src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"
+        defer>
+    </script>
+
+    <!-- JSZip library -->
+    <script
+        src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"
+        defer>
+    </script>
+
+    <!-- Website effects -->
+    <script src="script.js" defer></script>
+
+    <!-- Tool JavaScript -->
+    <script src="pdf-to-images.js" defer></script>
+
+</head>
+
+<body>
+
+    <header class="header">
+
+        <div class="container">
+
+            <a href="index.html" class="logo">UFoundTools</a>
+
+            <nav class="nav">
+                <a href="index.html">Home</a>
+                <a href="pdf-tools.html">PDF Tools</a>
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main class="p2i-page">
+
+        <div class="p2i-container">
+
+            <!-- Heading -->
+
+            <div class="p2i-heading">
+
+                <h1>PDF to Images Converter</h1>
+
+                <p>
+                    Convert PDF pages into high-quality JPG or PNG
+                    images quickly and easily.
+                </p>
+
+            </div>
+
+
+            <!-- Upload Section -->
+
+            <section class="p2i-card">
+
+                <div class="p2i-upload" id="p2iUpload">
+
+                    <div class="p2i-upload-icon">📄</div>
+
+                    <h2>Upload Your PDF</h2>
+
+                    <p>
+                        Drag and drop your PDF here or browse files.
+                    </p>
+
+                    <input
+                        type="file"
+                        id="p2iFileInput"
+                        accept="application/pdf,.pdf"
+                        hidden
+                    >
+
+                    <button
+                        type="button"
+                        class="p2i-button"
+                        id="p2iBrowseButton"
+                    >
+                        Choose PDF
+                    </button>
+
+                    <small>
+                        PDF files only · Maximum file size 30 MB
+                        · Maximum 50 pages
+                    </small>
+
+                </div>
+
+
+                <!-- PDF Information -->
+
+                <div class="p2i-file-info" id="p2iFileInfo" hidden>
+
+                    <div class="p2i-file-icon">📑</div>
+
+                    <div class="p2i-file-details">
+
+                        <h3 id="p2iFileName">document.pdf</h3>
+
+                        <p id="p2iFileDetails"></p>
+
+                    </div>
+
+                    <button
+                        type="button"
+                        class="p2i-remove-file"
+                        id="p2iRemoveButton"
+                        aria-label="Remove PDF"
+                    >
+                        ✕
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <!-- Conversion Settings -->
+
+            <section
+                class="p2i-card p2i-settings"
+                id="p2iSettings"
+                hidden
+            >
+
+                <h2>Conversion Settings</h2>
+
+                <div class="p2i-settings-grid">
+
+                    <div class="p2i-setting">
+
+                        <label for="p2iFormat">
+                            Image Format
+                        </label>
+
+                        <select id="p2iFormat">
+
+                            <option value="png">PNG</option>
+
+                            <option value="jpeg">JPG</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="p2i-setting">
+
+                        <label for="p2iScale">
+                            Image Resolution
+                        </label>
+
+                        <select id="p2iScale">
+
+                            <option value="1">Standard (1x)</option>
+
+                            <option value="1.5">High (1.5x)</option>
+
+                            <option value="2">Ultra (2x)</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="p2i-setting" id="p2iQualitySetting" hidden>
+
+                        <label for="p2iQuality">
+                            JPG Quality
+                        </label>
+
+                        <select id="p2iQuality">
+
+                            <option value="0.7">70%</option>
+
+                            <option value="0.8">80%</option>
+
+                            <option value="0.9" selected>90%</option>
+
+                            <option value="0.95">95%</option>
+
+                            <option value="1">100%</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <div class="p2i-info">
+
+                    Each PDF page will be converted into a separate image.
+                    Higher resolutions produce larger images and files.
+
+                </div>
+
+
+                <button
+                    type="button"
+                    class="p2i-button p2i-convert-button"
+                    id="p2iConvertButton"
+                >
+                    Convert PDF to Images
+                </button>
+
+                <p
+                    class="p2i-status"
+                    id="p2iStatus"
+                    role="status"
+                    aria-live="polite"
+                ></p>
+
+            </section>
+
+
+            <!-- Results -->
+
+            <section
+                class="p2i-card p2i-results"
+                id="p2iResults"
+                hidden
+            >
+
+                <div class="p2i-results-heading">
+
+                    <div>
+                        <h2>Converted Images</h2>
+
+                        <p id="p2iResultCount"></p>
+                    </div>
+
+                    <button
+                        type="button"
+                        class="p2i-button p2i-zip-button"
+                        id="p2iDownloadAll"
+                    >
+                        Download All ZIP
+                    </button>
+
+                </div>
+
+
+                <div
+                    class="p2i-image-grid"
+                    id="p2iImageGrid"
+                ></div>
+
+                <p
+                    class="p2i-status"
+                    id="p2iZipStatus"
+                    role="status"
+                    aria-live="polite"
+                ></p>
+
+            </section>
+
+
+            <!-- Privacy Note -->
+
+            <div class="p2i-privacy">
+
+                🔒 Your PDF is processed locally in your browser.
+                It is not uploaded to our servers.
+
+            </div>
+
+
+            <!-- About Section -->
+
+            <section class="p2i-about">
+
+                <h2>How to Convert PDF to Images?</h2>
+
+                <ol>
+
+                    <li>Upload your PDF document.</li>
+
+                    <li>Choose JPG or PNG image format.</li>
+
+                    <li>Select your preferred image resolution.</li>
+
+                    <li>Click Convert PDF to Images.</li>
+
+                    <li>Preview and download individual images or all images in a ZIP file.</li>
+
+                </ol>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <p>© 2026 UFoundTools. All rights reserved.</p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

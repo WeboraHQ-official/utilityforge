@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Compress PDF Online Free | UFoundTools</title>
+    <meta name="description" content="Compress PDF files online for free. Reduce PDF file size with adjustable compression levels directly in your browser.">
+    <link rel="canonical" href="https://ufoundtools.pages.dev/compress-pdf">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">UFoundTools</a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="pdf-tools.html">Pdf Tools</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="cpdf-page">
+
+        <a href="pdf-tools.html" class="cpdf-back-link">← Back to PDF Tools</a>
+
+        <div class="cpdf-heading">
+            <h1>Compress PDF</h1>
+            <p>Reduce the file size of your PDF documents quickly and easily.</p>
+        </div>
+
+        <section class="cpdf-container">
+
+            <div class="cpdf-upload" id="cpdfUpload">
+                <div class="cpdf-upload-icon">📄</div>
+                <h2>Upload your PDF</h2>
+                <p>Drag and drop your PDF here or browse files</p>
+
+                <input type="file" id="cpdfFileInput" accept=".pdf,application/pdf" hidden>
+
+                <button type="button" class="cpdf-select-btn" id="cpdfSelectBtn">
+                    Choose PDF
+                </button>
+
+                <small>Maximum file size: 30 MB | Maximum pages: 50</small>
+            </div>
+
+            <div class="cpdf-file-info" id="cpdfFileInfo" hidden>
+                <div class="cpdf-file-icon">📕</div>
+
+                <div class="cpdf-file-details">
+                    <h3 id="cpdfFileName">document.pdf</h3>
+                    <p id="cpdfFileSize"></p>
+                    <p id="cpdfPageCount"></p>
+                </div>
+
+                <button type="button" class="cpdf-remove-btn" id="cpdfRemoveBtn">
+                    Remove
+                </button>
+            </div>
+
+            <div class="cpdf-settings" id="cpdfSettings" hidden>
+
+                <h2>Compression Level</h2>
+                <p class="cpdf-settings-description">
+                    Choose how much you want to reduce your PDF size.
+                </p>
+
+                <div class="cpdf-quality-options">
+
+                    <label class="cpdf-quality-option">
+                        <input type="radio" name="cpdfQuality" value="high">
+                        <span class="cpdf-option-content">
+                            <strong>High Quality</strong>
+                            <small>Better image clarity, larger file size.</small>
+                        </span>
+                    </label>
+
+                    <label class="cpdf-quality-option">
+                        <input type="radio" name="cpdfQuality" value="recommended" checked>
+                        <span class="cpdf-option-content">
+                            <strong>Recommended</strong>
+                            <small>Balanced quality and file size.</small>
+                        </span>
+                    </label>
+
+                    <label class="cpdf-quality-option">
+                        <input type="radio" name="cpdfQuality" value="maximum">
+                        <span class="cpdf-option-content">
+                            <strong>Maximum Compression</strong>
+                            <small>Smaller file size, lower image quality.</small>
+                        </span>
+                    </label>
+
+                </div>
+
+                <div class="cpdf-warning">
+                    <strong>Important:</strong>
+                    This compression method converts PDF pages into images.
+                    Text in the compressed PDF will no longer be selectable or searchable.
+                    Some PDFs may not become smaller.
+                </div>
+
+                <button type="button" class="cpdf-compress-btn" id="cpdfCompressBtn">
+                    Compress PDF
+                </button>
+
+            </div>
+
+            <div class="cpdf-progress-area" id="cpdfProgressArea" hidden>
+                <p id="cpdfProgressText">Preparing PDF...</p>
+
+                <div class="cpdf-progress-track">
+                    <div class="cpdf-progress-bar" id="cpdfProgressBar"></div>
+                </div>
+            </div>
+
+            <div class="cpdf-result" id="cpdfResult" hidden>
+
+                <h2>Compression Complete!</h2>
+
+                <div class="cpdf-result-stats">
+
+                    <div class="cpdf-stat">
+                        <span>Original Size</span>
+                        <strong id="cpdfOriginalSize"></strong>
+                    </div>
+
+                    <div class="cpdf-stat">
+                        <span>Compressed Size</span>
+                        <strong id="cpdfCompressedSize"></strong>
+                    </div>
+
+                    <div class="cpdf-stat">
+                        <span>Size Difference</span>
+                        <strong id="cpdfSavedSize"></strong>
+                    </div>
+
+                </div>
+
+                <p class="cpdf-result-message" id="cpdfResultMessage"></p>
+
+                <button type="button" class="cpdf-download-btn" id="cpdfDownloadBtn">
+                    Download Compressed PDF
+                </button>
+
+                <button type="button" class="cpdf-again-btn" id="cpdfAgainBtn">
+                    Compress Another PDF
+                </button>
+
+            </div>
+
+            <div class="cpdf-status" id="cpdfStatus" role="status" aria-live="polite"></div>
+
+        </section>
+
+        <p class="cpdf-privacy-note">
+            🔒 Your PDF is processed directly in your browser.
+            It is not uploaded to UFoundTools servers.
+        </p>
+
+    </main>
+
+    <script src="script.js"></script>
+    <script src="compress-pdf.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Free Online Image Resizer | UFoundTools</title>
+
+    <meta name="description"
+        content="Resize images online for free with UFoundTools. Set custom image dimensions while maintaining the original aspect ratio.">
+
+    <meta name="robots" content="index, follow">
+
+    <link rel="canonical" href="https://ufoundtools.pages.dev/image-resizer">
+
+    <meta name="theme-color" content="#0f172a">
+
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            UFound<span>Tools</span>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="image-tools.html">Image Tools</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="hero-content">
+
+                <span class="tag">FREE IMAGE RESIZER</span>
+
+                <h1>
+                    Image Resizer.<br>
+                    <span>Resize Images Easily.</span>
+                </h1>
+
+                <p>
+                    Resize your images to any dimensions
+                    while maintaining their quality and proportions.
+                </p>
+
+            </div>
+        </section>
+
+        <section class="tools-section">
+
+            <div class="section-heading">
+                <span class="tag">IMAGE RESIZING</span>
+                <h2>Resize Your Image</h2>
+                <p>Upload an image and enter your desired dimensions.</p>
+            </div>
+
+            <div class="converter-container">
+
+                <div class="converter-upload">
+
+                    <div class="tool-icon">📐</div>
+
+                    <h3>Select Your Image</h3>
+
+                    <p>Choose an image from your device.</p>
+
+                    <input
+                        type="file"
+                        id="imageInput"
+                        accept="image/*">
+
+                    <div id="imagePreview" class="image-preview">
+                        <p>Your image preview will appear here.</p>
+                    </div>
+
+                    <div class="resize-controls">
+
+                        <div class="resize-input-group">
+                            <label for="imageWidth">Width (px)</label>
+                            <input
+                                type="number"
+                                id="imageWidth"
+                                min="1"
+                                placeholder="Enter width">
+                        </div>
+
+                        <div class="resize-input-group">
+                            <label for="imageHeight">Height (px)</label>
+                            <input
+                                type="number"
+                                id="imageHeight"
+                                min="1"
+                                placeholder="Enter height">
+                        </div>
+
+                    </div>
+
+                    <label class="aspect-ratio-option">
+                        <input type="checkbox" id="maintainRatio" checked>
+                        Maintain aspect ratio
+                    </label>
+
+                    <button id="resizeBtn" class="convert-btn" disabled>
+                        Resize Image
+                    </button>
+
+                    <p id="conversionStatus" class="conversion-status"></p>
+
+                </div>
+
+                <p class="privacy-note">
+                    🔒 Your images are processed directly in your browser.
+                    They are not uploaded to our servers.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 UFoundTools. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="image-resizer.js"></script>
+
+</body>
+</html>
